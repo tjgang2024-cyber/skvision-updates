@@ -1,14 +1,12 @@
 {
-  "versionCode": 23,
-  "versionName": "5.5",
+  "versionCode": 24,
+  "versionName": "5.6",
   "apkUrl": "https://tjgang2024-cyber.github.io/skvision-updates/SK-Vision.apk",
-  "size": 26323083,
-  "sha256": "73d03e8e483fb9f1fb7e9573f513c89693653f85ba55cb157f1d999c96d907a4",
+  "size": 26323082,
+  "sha256": "5702b2202879489c5c119e0cf5564d54837e84313de984e34660689c7b26175f",
   "published": "2026-12-21",
   "notes": [
-    "Automatic in-app updates (check, download, verify, install)",
-    "Faster hand tracking: every camera frame, lower lag",
-    "Offline mode: 3D engine and AI models inside the app",
-    "Single-eye and split-eye VR, front-arc screens"
+    "Over-the-air update delivery (5.5 -> 5.6)",
+    "Bug fixes and stability improvements"
   ]
 }
