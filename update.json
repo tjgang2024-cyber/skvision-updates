@@ -3,12 +3,12 @@
   "versionName": "6.0",
   "apkUrl": "https://tjgang2024-cyber.github.io/skvision-updates/SK-Vision.apk",
   "size": 26925662,
-  "sha256": "8b0705041eeebcf21594b00b0e60142c2c5bcaa7e3de58990b88e9da699f9bac",
+  "sha256": "e30a416d0ad96c4c89474e269204d0dadb82e3c8afc760d4d70cfa12950cd71d",
   "published": "2026-12-21",
   "notes": [
     "Spatial Home: 3D floating app launcher over live camera",
     "Photos app: Years / Months / Days / All timeline, large preview, add phone photos",
     "Messages and Files windows; free window move, resize, minimize, close, restore",
-    "Faster hand-tracking pipeline; offline mode; split-eye VR unchanged"
+    "Finger taps on 3D panel controls fixed for Android WebView"
   ]
 }
